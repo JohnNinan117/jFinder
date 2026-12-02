@@ -995,6 +995,12 @@
     "company": "eventualcomputing",
     "source": "Ashby"
   },
+  "https://jobs.ashbyhq.com/exa/36daa8de-b491-4053-ace7-dfda7717fe55/application": {
+    "first_seen": "2026-12-02T04:38:15+00:00",
+    "title": "GTM Systems Engineer",
+    "company": "exa",
+    "source": "Ashby"
+  },
   "https://jobs.ashbyhq.com/exa/a755737f-2181-45aa-8f33-f828dd0b0592/application": {
     "first_seen": "2026-10-29T23:22:39+00:00",
     "title": "Software Engineer, Web Crawling",
@@ -1568,6 +1574,12 @@
   "https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f/application": {
     "first_seen": "2026-10-14T18:43:42+00:00",
     "title": "FinOps Data Engineer ",
+    "company": "supabase",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d/application": {
+    "first_seen": "2026-12-02T04:38:15+00:00",
+    "title": "Software Engineer - Pipelines",
     "company": "supabase",
     "source": "Ashby"
   },
