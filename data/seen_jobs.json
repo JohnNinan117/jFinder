@@ -125,6 +125,12 @@
     "company": "ATOMS Careers page",
     "source": "Greenhouse"
   },
+  "https://job-boards.greenhouse.io/cssmerge/jobs/8967463002": {
+    "first_seen": "2026-12-03T05:11:54+00:00",
+    "title": "Backend Engineer",
+    "company": "ATOMS Careers page",
+    "source": "Greenhouse"
+  },
   "https://job-boards.greenhouse.io/dashlane/jobs/8169067": {
     "first_seen": "2026-09-02T19:52:38+00:00",
     "title": "Software Engineer - Security Features",
@@ -236,6 +242,12 @@
   "https://job-boards.greenhouse.io/graphcore/jobs/8911255002": {
     "first_seen": "2026-10-23T22:19:28+00:00",
     "title": "Software Engineer - Triton",
+    "company": "Graphcore",
+    "source": "Greenhouse"
+  },
+  "https://job-boards.greenhouse.io/graphcore/jobs/8959826002": {
+    "first_seen": "2026-12-03T05:11:54+00:00",
+    "title": "Cloud Software Engineering Intern",
     "company": "Graphcore",
     "source": "Greenhouse"
   },
@@ -837,6 +849,12 @@
     "first_seen": "2026-10-01T20:24:21+00:00",
     "title": "Langfuse - Product Engineer, Integrations",
     "company": "clickhouse",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/clipboard/830141c0-a405-4942-80b3-21a240704dcb/application": {
+    "first_seen": "2026-12-03T05:11:54+00:00",
+    "title": "Technical Systems Developer",
+    "company": "clipboard",
     "source": "Ashby"
   },
   "https://jobs.ashbyhq.com/coderabbit/50e51501-4421-496f-95ea-c793aed3bd51/application": {
@@ -1852,6 +1870,12 @@
     "title": "Support Engineer, Payments Infrastructure",
     "company": "Basis Theory",
     "source": "Bessemer Portfolio Jobs"
+  },
+  "https://www.octant.bio/jobs?gh_jid=6277072004": {
+    "first_seen": "2026-12-03T05:11:54+00:00",
+    "title": "Software Engineer, Agentic Discovery",
+    "company": "Octant",
+    "source": "a16z Portfolio Jobs"
   },
   "https://www.qventus.com/company/working-qventus/job?gh_jid=4472326009": {
     "first_seen": "2026-10-29T19:02:38+00:00",
