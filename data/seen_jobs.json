@@ -869,6 +869,12 @@
     "company": "clipboard",
     "source": "Ashby"
   },
+  "https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a/application": {
+    "first_seen": "2026-12-08T05:08:35+00:00",
+    "title": "Software Engineer - Intern",
+    "company": "CodeRabbit",
+    "source": "Ashby"
+  },
   "https://jobs.ashbyhq.com/coderabbit/50e51501-4421-496f-95ea-c793aed3bd51/application": {
     "first_seen": "2026-11-26T02:54:58+00:00",
     "title": "Software Engineer - New Grad",
@@ -1286,6 +1292,12 @@
   "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413/application": {
     "first_seen": "2026-11-07T02:56:46+00:00",
     "title": "Software Engineering Intern, Frontend (Summer 2027)",
+    "company": "notion",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d/application": {
+    "first_seen": "2026-12-08T05:08:35+00:00",
+    "title": "Software Engineer, Infrastructure Security",
     "company": "notion",
     "source": "Ashby"
   },
@@ -1862,6 +1874,12 @@
   "https://www.comeet.com/jobs/sentra/87.00B/backend-engineer/7E.653": {
     "first_seen": "2026-11-04T23:47:02+00:00",
     "title": "Backend Engineer",
+    "company": "Sentra",
+    "source": "Bessemer Portfolio Jobs"
+  },
+  "https://www.comeet.com/jobs/sentra/87.00B/web-developer/C2.67B": {
+    "first_seen": "2026-12-08T05:08:35+00:00",
+    "title": "Web Developer",
     "company": "Sentra",
     "source": "Bessemer Portfolio Jobs"
   },
