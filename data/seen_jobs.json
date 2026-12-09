@@ -1199,6 +1199,12 @@
     "company": "langchain",
     "source": "Ashby"
   },
+  "https://jobs.ashbyhq.com/legora/62ee78da-c4ce-490c-a97c-43a019730df6/application": {
+    "first_seen": "2026-12-09T02:43:48+00:00",
+    "title": "Solutions Engineer Associate",
+    "company": "legora",
+    "source": "Ashby"
+  },
   "https://jobs.ashbyhq.com/legora/ceda582e-2513-46da-b038-946258c035e1/application": {
     "first_seen": "2026-10-08T22:12:06+00:00",
     "title": "Software Engineer - Internal Tooling",
@@ -1443,6 +1449,12 @@
     "first_seen": "2026-10-22T13:54:31+00:00",
     "title": "Applied AI Engineer (Full-Stack)",
     "company": "pinecone",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/plaid/f214bf6c-2008-4eab-8943-03f5d03088c2/application": {
+    "first_seen": "2026-12-09T02:43:48+00:00",
+    "title": "Software Engineer - Security Engineering",
+    "company": "plaid",
     "source": "Ashby"
   },
   "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application": {
