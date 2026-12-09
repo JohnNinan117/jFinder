@@ -317,6 +317,18 @@
     "company": "Reddit",
     "source": "Greenhouse"
   },
+  "https://job-boards.greenhouse.io/reddit/jobs/8460600": {
+    "first_seen": "2026-12-09T16:58:58+00:00",
+    "title": "Sr. Machine Learning Engineer",
+    "company": "Reddit",
+    "source": "Greenhouse"
+  },
+  "https://job-boards.greenhouse.io/reddit/jobs/8460679": {
+    "first_seen": "2026-12-09T16:58:58+00:00",
+    "title": "Software Engineer",
+    "company": "Reddit",
+    "source": "Greenhouse"
+  },
   "https://job-boards.greenhouse.io/starburst/jobs/5455394008": {
     "first_seen": "2026-10-22T01:37:29+00:00",
     "title": "Customer Support Engineer",
@@ -1754,6 +1766,12 @@
   "https://jobs.overjoy.ai/41917": {
     "first_seen": "2026-11-21T02:32:33+00:00",
     "title": "Forward Deployed Growth Engineer",
+    "company": "Overjoy",
+    "source": "Bessemer Portfolio Jobs"
+  },
+  "https://jobs.overjoy.ai/42323": {
+    "first_seen": "2026-12-09T16:58:58+00:00",
+    "title": "Forward Deployed GTM Engineer - Korea",
     "company": "Overjoy",
     "source": "Bessemer Portfolio Jobs"
   },
