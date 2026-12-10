@@ -161,6 +161,12 @@
     "company": "Everlaw",
     "source": "Greenhouse"
   },
+  "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003": {
+    "first_seen": "2026-12-10T06:56:27+00:00",
+    "title": "Software Engineer Intern, Java \u2013 Apps Team",
+    "company": "Forward ",
+    "source": "Greenhouse"
+  },
   "https://job-boards.greenhouse.io/graphcore/jobs/8543115002": {
     "first_seen": "2026-08-26T20:11:35+00:00",
     "title": "Software Engineer - Triton",
@@ -1187,6 +1193,12 @@
     "company": "hercules",
     "source": "Ashby"
   },
+  "https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3/application": {
+    "first_seen": "2026-12-10T06:56:27+00:00",
+    "title": "MTS, Full-Stack Product Engineer",
+    "company": "inferact",
+    "source": "Ashby"
+  },
   "https://jobs.ashbyhq.com/inngest/33b9f4ae-3be8-4a00-8548-8a00c276fd88/application": {
     "first_seen": "2026-10-30T05:59:29+00:00",
     "title": "Developer Success Engineer",
@@ -1328,6 +1340,12 @@
   "https://jobs.ashbyhq.com/notion/9fc52821-c394-4a80-85ba-5f1d7c36fb2b/application": {
     "first_seen": "2026-08-25T15:11:30+00:00",
     "title": "Data Scientist, Growth",
+    "company": "notion",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4/application": {
+    "first_seen": "2026-12-10T06:56:27+00:00",
+    "title": "Data Scientist, Growth Marketing ",
     "company": "notion",
     "source": "Ashby"
   },
