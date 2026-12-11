@@ -1457,6 +1457,12 @@
     "company": "paraform",
     "source": "Ashby"
   },
+  "https://jobs.ashbyhq.com/periodic-labs/08f2c766-fdab-41d8-b261-cfb0190a8481/application": {
+    "first_seen": "2026-12-11T16:31:07+00:00",
+    "title": "Software Engineer, Autonomous Lab",
+    "company": "periodic-labs",
+    "source": "Ashby"
+  },
   "https://jobs.ashbyhq.com/physicalintelligence/86237337-963a-4e0e-bcf7-82d366e5f0fc/application": {
     "first_seen": "2026-09-16T20:14:56+00:00",
     "title": "Fullstack Software Engineer, Robot Interfaces ",
@@ -1694,6 +1700,12 @@
   "https://jobs.ashbyhq.com/temporal/81cc8698-59f8-418a-85fd-1fc154b33ee4/application": {
     "first_seen": "2026-09-29T18:42:12+00:00",
     "title": "Software Engineer II, OSS",
+    "company": "temporal",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/temporal/91660191-6142-4910-82f0-3ec16dc40519/application": {
+    "first_seen": "2026-12-11T16:31:07+00:00",
+    "title": "Software Engineer II, SDK (Language Runtime)",
     "company": "temporal",
     "source": "Ashby"
   },
