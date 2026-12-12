@@ -131,6 +131,12 @@
     "company": "ATOMS Careers page",
     "source": "Greenhouse"
   },
+  "https://job-boards.greenhouse.io/cssmerge/jobs/8982046002": {
+    "first_seen": "2026-12-12T08:49:59+00:00",
+    "title": "Software Engineer - Networking",
+    "company": "ATOMS Careers page",
+    "source": "Greenhouse"
+  },
   "https://job-boards.greenhouse.io/dashlane/jobs/8169067": {
     "first_seen": "2026-09-02T19:52:38+00:00",
     "title": "Software Engineer - Security Features",
@@ -1715,6 +1721,12 @@
     "company": "tenex",
     "source": "Ashby"
   },
+  "https://jobs.ashbyhq.com/tennr/4b19b1ec-a7ee-43ba-9882-f75bed884b62/application": {
+    "first_seen": "2026-12-12T08:49:59+00:00",
+    "title": "Associate Forward Deployed Engineer",
+    "company": "Tennr",
+    "source": "Ashby"
+  },
   "https://jobs.ashbyhq.com/the-exploration-company/446ca823-dbc2-4f82-8a31-169690b75cf2/application": {
     "first_seen": "2026-09-11T11:31:48+00:00",
     "title": "Flight Software Engineer",
@@ -1737,6 +1749,12 @@
     "first_seen": "2026-11-13T17:51:16+00:00",
     "title": "Forward Deployed Engineer",
     "company": "typesafe-ai",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/vapi/1bbff9a1-31a0-49cf-b65a-12dd6158f7c1/application": {
+    "first_seen": "2026-12-12T08:49:59+00:00",
+    "title": "Machine Learning Engineer ",
+    "company": "vapi",
     "source": "Ashby"
   },
   "https://jobs.ashbyhq.com/viggle/98352e43-0f84-4df8-9f17-88520fe8314a/application": {
