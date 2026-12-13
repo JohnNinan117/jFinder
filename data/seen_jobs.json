@@ -1835,6 +1835,12 @@
     "company": "Pydantic",
     "source": "Sequoia Portfolio Jobs"
   },
+  "https://shizuku.ai/careers/?job=3": {
+    "first_seen": "2026-12-13T01:16:58+00:00",
+    "title": "ML Engineer",
+    "company": "Shizuku AI",
+    "source": "a16z Portfolio Jobs"
+  },
   "https://synd.io/careers/?gh_jid=6195274004": {
     "first_seen": "2026-09-17T22:16:49+00:00",
     "title": "Software Developer, Integrations (Calgary)",
