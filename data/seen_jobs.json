@@ -479,6 +479,12 @@
     "company": "Etched",
     "source": "Ashby"
   },
+  "https://jobs.ashbyhq.com/Etched/b3df12eb-21b0-4111-8c2b-983747fed89e/application": {
+    "first_seen": "2026-12-16T09:54:21+00:00",
+    "title": "Systems Engineer, Datacenter Networking",
+    "company": "Etched",
+    "source": "Ashby"
+  },
   "https://jobs.ashbyhq.com/Factory/3925b957-844c-41a1-ac5f-e782adff05c3/application": {
     "first_seen": "2026-08-25T17:49:40+00:00",
     "title": "Technical Support Engineer -US - Remote; San Francisco, CA",
@@ -507,6 +513,12 @@
     "first_seen": "2026-08-25T17:01:14+00:00",
     "title": "Solutions Engineer (Pre-Sales)",
     "company": "Gumloop",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/Harmonic/fa042545-7707-46c1-a58d-0a1b6c96e767/application": {
+    "first_seen": "2026-12-16T09:54:21+00:00",
+    "title": "Forward Deployed Engineer, Infrastructure",
+    "company": "Harmonic",
     "source": "Ashby"
   },
   "https://jobs.ashbyhq.com/Mintlify/e75e8952-9c32-4d33-abf7-9926d54e1e73/application": {
@@ -1181,6 +1193,12 @@
     "company": "happyrobot.ai",
     "source": "Ashby"
   },
+  "https://jobs.ashbyhq.com/happyrobot.ai/5c4a3dce-db0d-42ff-b86b-adca9abaac99/application": {
+    "first_seen": "2026-12-16T09:54:21+00:00",
+    "title": "Machine Learning Systems Engineer - Training & Inference",
+    "company": "happyrobot.ai",
+    "source": "Ashby"
+  },
   "https://jobs.ashbyhq.com/hercules/3187fa14-42b7-4bf5-b0a0-de6c85d6482b/application": {
     "first_seen": "2026-10-31T02:30:38+00:00",
     "title": "Technical Customer Support Engineer, North America (Weekend Coverage)",
@@ -1665,6 +1683,18 @@
     "first_seen": "2026-09-09T06:05:05+00:00",
     "title": "Software Engineer Intern, Cloud Platform",
     "company": "semgrep",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application": {
+    "first_seen": "2026-12-16T09:54:21+00:00",
+    "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
+    "company": "shield",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a/application": {
+    "first_seen": "2026-12-16T09:54:21+00:00",
+    "title": "Junior 3D Graphics Software Engineer - KS",
+    "company": "shield",
     "source": "Ashby"
   },
   "https://jobs.ashbyhq.com/spruceid/3d182b7f-482e-45b2-8668-f04f0b5fda8e/application": {
