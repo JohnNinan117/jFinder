@@ -1871,6 +1871,12 @@
     "company": "Point",
     "source": "a16z Portfolio Jobs"
   },
+  "https://pydantic.dev/jobs/enterprise-developer-relations-engineer": {
+    "first_seen": "2026-12-20T13:31:22+00:00",
+    "title": "Enterprise Developer Relations Engineer",
+    "company": "Pydantic",
+    "source": "Sequoia Portfolio Jobs"
+  },
   "https://pydantic.dev/jobs/pre-sales-solutions-engineer": {
     "first_seen": "2026-11-03T21:09:50+00:00",
     "title": "Pre-Sales Solutions Engineer",
