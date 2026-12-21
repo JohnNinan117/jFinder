@@ -11,6 +11,12 @@
     "company": "Abnormal",
     "source": "Greenhouse"
   },
+  "https://algox2.com/careers/field-support-engineer": {
+    "first_seen": "2026-12-21T20:19:14+00:00",
+    "title": "Field Support Engineer",
+    "company": "AlgoX2",
+    "source": "Bessemer Portfolio Jobs"
+  },
   "https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288": {
     "first_seen": "2026-12-17T15:54:39+00:00",
     "title": "Junior AI Product Engineer",
@@ -857,6 +863,18 @@
     "company": "base-power",
     "source": "Ashby"
   },
+  "https://jobs.ashbyhq.com/base-power/10772e1c-dfad-4161-9e9e-5f34728c4745/application": {
+    "first_seen": "2026-12-21T20:19:14+00:00",
+    "title": "Software Engineer, Infrastructure",
+    "company": "base-power",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410/application": {
+    "first_seen": "2026-12-21T20:19:14+00:00",
+    "title": "Software Engineer, Backend",
+    "company": "base-power",
+    "source": "Ashby"
+  },
   "https://jobs.ashbyhq.com/base-power/2fd9d020-3f75-4ea1-bdd7-1fb5d7723ebc/application": {
     "first_seen": "2026-11-21T02:32:33+00:00",
     "title": "Embedded Software Engineer, Platform",
@@ -866,6 +884,12 @@
   "https://jobs.ashbyhq.com/base-power/5353ea33-57d4-46fa-9a96-e392a3f841bc/application": {
     "first_seen": "2026-09-14T19:27:42+00:00",
     "title": "Software Engineering Intern",
+    "company": "base-power",
+    "source": "Ashby"
+  },
+  "https://jobs.ashbyhq.com/base-power/5ea771cb-099f-40e7-a73f-a813494dc037/application": {
+    "first_seen": "2026-12-21T20:19:14+00:00",
+    "title": "Software Engineer, Backend - Distributed Compute",
     "company": "base-power",
     "source": "Ashby"
   },
@@ -1864,6 +1888,12 @@
     "title": "Forward Deployed GTM Engineer - Korea",
     "company": "Overjoy",
     "source": "Bessemer Portfolio Jobs"
+  },
+  "https://macro.com/jobs#software-engineer": {
+    "first_seen": "2026-12-21T20:19:14+00:00",
+    "title": "Software Engineer",
+    "company": "Macro",
+    "source": "a16z Portfolio Jobs"
   },
   "https://point.com/hiring?gh_jid=8829278002": {
     "first_seen": "2026-09-23T06:05:36+00:00",
