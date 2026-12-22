@@ -413,6 +413,12 @@
     "company": "Braintrust",
     "source": "Ashby"
   },
+  "https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8/application": {
+    "first_seen": "2026-12-22T18:02:38+00:00",
+    "title": "Software Engineer, Client Infrastructure",
+    "company": "Braintrust",
+    "source": "Ashby"
+  },
   "https://jobs.ashbyhq.com/Browserbase/689df609-4658-4769-bc2c-5962516237bb/application": {
     "first_seen": "2026-09-23T11:48:49+00:00",
     "title": "Software Engineer (Dashboard) - New York",
@@ -1906,6 +1912,12 @@
     "title": "Software Engineer",
     "company": "Macro",
     "source": "a16z Portfolio Jobs"
+  },
+  "https://os.pl.xyz/jobs/openings/cmxextytt0070s001j1e9ylez": {
+    "first_seen": "2026-12-22T18:02:38+00:00",
+    "title": "Software Engineer, Applications & Systems",
+    "company": "Protocol Labs",
+    "source": "Sequoia Portfolio Jobs"
   },
   "https://point.com/hiring?gh_jid=8829278002": {
     "first_seen": "2026-09-23T06:05:36+00:00",
